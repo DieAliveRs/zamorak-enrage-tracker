@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T15:43:56.015726+00:00",
-    "count": 11021
+    "generated_at": "2026-11-29T22:17:18.043854+00:00",
+    "count": 11022
   },
   "records": [
     {
@@ -3683,6 +3683,16 @@
         }
       ],
       "killTimeSeconds": 862.80005
+    },
+    {
+      "enrage": 44800,
+      "timeOfKill": 1795987080,
+      "members": [
+        {
+          "name": "Brunn"
+        }
+      ],
+      "killTimeSeconds": 572.4
     },
     {
       "enrage": 44800,
