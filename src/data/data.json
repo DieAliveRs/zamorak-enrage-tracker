@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T23:44:30.901311+00:00",
-    "count": 11037
+    "generated_at": "2026-12-14T11:01:34.554837+00:00",
+    "count": 11038
   },
   "records": [
     {
@@ -11943,6 +11943,16 @@
         }
       ],
       "killTimeSeconds": 762.60004
+    },
+    {
+      "enrage": 27400,
+      "timeOfKill": 1797220309,
+      "members": [
+        {
+          "name": "Khristmas"
+        }
+      ],
+      "killTimeSeconds": 763.2
     },
     {
       "enrage": 27400,
