@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T18:16:17.644457+00:00",
-    "count": 11098
+    "generated_at": "2026-12-26T22:04:07.757284+00:00",
+    "count": 11100
   },
   "records": [
     {
@@ -17425,6 +17425,16 @@
       "killTimeSeconds": 810.00006
     },
     {
+      "enrage": 25022,
+      "timeOfKill": 1798321907,
+      "members": [
+        {
+          "name": "Tiny\u00a0Birbs"
+        }
+      ],
+      "killTimeSeconds": 626.4
+    },
+    {
       "enrage": 25020,
       "timeOfKill": 1768883250,
       "members": [
@@ -23463,6 +23473,16 @@
         }
       ],
       "killTimeSeconds": 819.00006
+    },
+    {
+      "enrage": 21600,
+      "timeOfKill": 1798312548,
+      "members": [
+        {
+          "name": "NeoZero"
+        }
+      ],
+      "killTimeSeconds": 691.2
     },
     {
       "enrage": 21600,
