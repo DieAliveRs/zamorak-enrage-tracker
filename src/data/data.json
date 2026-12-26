@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T00:14:07.175163+00:00",
-    "count": 11092
+    "generated_at": "2026-12-26T06:12:45.034134+00:00",
+    "count": 11095
   },
   "records": [
     {
@@ -8486,6 +8486,16 @@
     },
     {
       "enrage": 30000,
+      "timeOfKill": 1798251706,
+      "members": [
+        {
+          "name": "Khristmas"
+        }
+      ],
+      "killTimeSeconds": 750.60004
+    },
+    {
+      "enrage": 30000,
       "timeOfKill": 1791753489,
       "members": [
         {
@@ -10813,6 +10823,16 @@
         }
       ],
       "killTimeSeconds": 763.80005
+    },
+    {
+      "enrage": 28300,
+      "timeOfKill": 1798257036,
+      "members": [
+        {
+          "name": "Raw"
+        }
+      ],
+      "killTimeSeconds": 521.4
     },
     {
       "enrage": 28300,
@@ -18703,6 +18723,16 @@
         }
       ],
       "killTimeSeconds": 741.0
+    },
+    {
+      "enrage": 24322,
+      "timeOfKill": 1798258284,
+      "members": [
+        {
+          "name": "Tiny\u00a0Birbs"
+        }
+      ],
+      "killTimeSeconds": 631.2
     },
     {
       "enrage": 24320,
