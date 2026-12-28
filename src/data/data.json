@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T23:10:20.748134+00:00",
-    "count": 11106
+    "generated_at": "2026-12-28T02:51:53.111035+00:00",
+    "count": 11107
   },
   "records": [
     {
@@ -15763,6 +15763,16 @@
         }
       ],
       "killTimeSeconds": 700.2
+    },
+    {
+      "enrage": 25922,
+      "timeOfKill": 1798421686,
+      "members": [
+        {
+          "name": "Tiny\u00a0Birbs"
+        }
+      ],
+      "killTimeSeconds": 643.2
     },
     {
       "enrage": 25920,
