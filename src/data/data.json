@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T08:01:04.055764+00:00",
-    "count": 11120
+    "generated_at": "2026-12-30T16:00:27.263869+00:00",
+    "count": 11121
   },
   "records": [
     {
@@ -8163,6 +8163,16 @@
         }
       ],
       "killTimeSeconds": 769.2
+    },
+    {
+      "enrage": 31000,
+      "timeOfKill": 1798625406,
+      "members": [
+        {
+          "name": "Raw"
+        }
+      ],
+      "killTimeSeconds": 511.2
     },
     {
       "enrage": 31000,
