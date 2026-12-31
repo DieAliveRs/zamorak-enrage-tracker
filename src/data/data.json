@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T09:44:43.235229+00:00",
-    "count": 11125
+    "generated_at": "2026-12-31T17:32:26.818419+00:00",
+    "count": 11127
   },
   "records": [
     {
@@ -7773,6 +7773,16 @@
         }
       ],
       "killTimeSeconds": 505.2
+    },
+    {
+      "enrage": 32100,
+      "timeOfKill": 1798720855,
+      "members": [
+        {
+          "name": "Raw"
+        }
+      ],
+      "killTimeSeconds": 510.00003
     },
     {
       "enrage": 32100,
@@ -17643,6 +17653,16 @@
         }
       ],
       "killTimeSeconds": 873.60004
+    },
+    {
+      "enrage": 25000,
+      "timeOfKill": 1798734831,
+      "members": [
+        {
+          "name": "NeoZero"
+        }
+      ],
+      "killTimeSeconds": 738.60004
     },
     {
       "enrage": 25000,
