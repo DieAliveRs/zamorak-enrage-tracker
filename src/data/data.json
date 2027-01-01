@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T22:50:36.737197+00:00",
-    "count": 11128
+    "generated_at": "2027-01-01T03:34:52.829212+00:00",
+    "count": 11129
   },
   "records": [
     {
@@ -17433,6 +17433,16 @@
         }
       ],
       "killTimeSeconds": 767.4
+    },
+    {
+      "enrage": 25100,
+      "timeOfKill": 1798766310,
+      "members": [
+        {
+          "name": "NeoZero"
+        }
+      ],
+      "killTimeSeconds": 746.4
     },
     {
       "enrage": 25100,
